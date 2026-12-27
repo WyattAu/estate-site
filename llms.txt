@@ -1,0 +1,11 @@
+# estate-site
+
+> The WyattAu Rust estate's index page, rendered by [docs-core](https://docs.rs/docs-core); the estate's own markdown engine, consumed here exactly as an outside project would consume the published crate.
+
+- [ci.yml](.github/workflows/ci.yml)
+- [site.yml](.github/workflows/site.yml)
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [deny.toml](deny.toml)
+- [main.rs](src/main.rs)
+- [imports.lock](supply-chain/imports.lock)
